@@ -79,7 +79,9 @@ class MMRAG:
                 check_url=None,
                 search_url=None,
                 check_vlm="Qwen/Qwen3-VL-8B-Instruct",
-                max_steps=10
+                max_steps=10,
+                annotation_dir=None,
+                results_root=None
                 ):
         if experiment_type not in ('vanilla_rag', 'gold_rag', 'react', 'tooluse', 'vidorag'):
             raise ValueError(f"Unsupported experiment type: {experiment_type}")
@@ -101,7 +103,12 @@ class MMRAG:
 
         self.dataset_dir = os.path.join(PROJECT_ROOT, 'FinMRAGAgent', 'data', dataset)
         self.img_dir = os.path.join(self.dataset_dir, "img")
-        self.results_dir = os.path.join(PROJECT_ROOT, "results", experiment_type)
+        # Annotation and result locations; defaults match the original layout.
+        # A subset run points annotation_dir at e.g. data_bench_subset and
+        # results_root at e.g. results_subset so it never mixes with full runs.
+        self.annotation_dir = annotation_dir or os.path.join(PROJECT_ROOT, 'data_bench')
+        results_root = results_root or os.path.join(PROJECT_ROOT, "results")
+        self.results_dir = os.path.join(results_root, experiment_type)
 
         self.search_url = search_url or f"http://127.0.0.1:{search_port}/search"
         self.port = search_port
@@ -490,7 +497,7 @@ class MMRAG:
         # 读取基准测试标注
         # rag_dataset_path = os.path.join(self.dataset_dir,self.query_file)
         # 从仓库的 data_bench 目录读取标注
-        rag_dataset_path = os.path.join(os.path.join(PROJECT_ROOT, 'data_bench'), self.query_file)
+        rag_dataset_path = os.path.join(self.annotation_dir, self.query_file)
 
         os.makedirs(os.path.dirname(self.output_file_path), exist_ok=True)
         Path(self.output_file_path).touch(exist_ok=True)
@@ -575,6 +582,10 @@ def arg_parse():
     parser.add_argument("--has_filter", type=str2bool, nargs="?", const=True, default=False, help="Legacy argument; agents filter pages internally")
     parser.add_argument("--search_ip", type=str, default="127.0.0.1", help="")
     parser.add_argument("--search_port", type=int, default=8111, help="The port of search engine")
+    parser.add_argument("--annotation_dir", type=str, default=None,
+                        help="Folder with the five annotation files (default: data_bench; subset: data_bench_subset)")
+    parser.add_argument("--results_root", type=str, default=None,
+                        help="Root folder for result files (default: results; use e.g. results_subset for subset runs)")
     args = parser.parse_args()
     return args
 
@@ -602,6 +613,8 @@ if __name__ == "__main__":
         search_url = search_url,
         check_vlm=args.check_vlm,
         max_steps=args.max_steps,
+        annotation_dir=args.annotation_dir,
+        results_root=args.results_root,
     )
     # import pdb;pdb.set_trace()
 

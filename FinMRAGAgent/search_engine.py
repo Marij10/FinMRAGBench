@@ -22,6 +22,7 @@ from llama_index.embeddings.huggingface import HuggingFaceEmbedding
 
 from llms.vl_embedding import VL_Embedding
 from utils.format_converter import nodefile2node,nodes2dict
+from utils.industry import parse_industries, tickers_for, filter_by_tickers
 
 import re
 import sys
@@ -129,15 +130,13 @@ class SearchEngine:
         return nodes2dict(recall_results)
     
     def load_nodes(self, industry=None):
-        if industry is not None: # 只对一个行业建库，只有合成数据时使用
-            ticker_list = list(industry_to_dict[industry].keys())
-            ticker_prefix_list = [f"{ticker}_10K" for ticker in ticker_list]
-            print(ticker_list)
-            files = os.listdir(self.node_dir)
-            files = [
-                f for f in files
-                if any(f.startswith(prefix) for prefix in ticker_prefix_list)
-            ]
+        # industry: None (all ten industries), one key ("Bank") or several,
+        # as a comma-separated string ("Bank,Apparel") or a list.
+        industries = parse_industries(industry, industry_to_dict)
+        if industries is not None: # 只对选定行业建库
+            tickers = tickers_for(industries, industry_to_dict)
+            print(f"Industries {industries}: {len(tickers)} tickers")
+            files = filter_by_tickers(os.listdir(self.node_dir), tickers)
         else: # 对全部行业建库
             files = os.listdir(self.node_dir)
         parsed_files = []
@@ -171,7 +170,7 @@ class SearchEngine:
     def load_query_engine(self, industry=None):
         print('Loading nodes...')
         if industry is not None:
-            print("Loading nodes..."+industry)
+            print(f"Loading nodes... {industry}")
 
         self.nodes = self.load_nodes(industry)
         max_workers = 10

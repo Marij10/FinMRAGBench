@@ -1,0 +1,969 @@
+{
+  "result": [
+    {
+      "id": 3,
+      "question": "Both Darden Restaurants and Texas Roadhouse in 2024 highlighted social media mismanagement as a material risk with potential adverse impacts on reputation and guest traffic.",
+      "answer": "Supported",
+      "explanation": "In Darden’s 2024 annual report (Fig.2), it states that failure to recognize, respond to, and manage social media impact could materially harm business, financial condition, and results. Texas Roadhouse’s 2024 report (Fig.5–6) also emphasizes risks of social media misuse, misinformation, and negative publicity that could damage reputation and reduce guest traffic. Both companies explicitly highlighted social media mismanagement as a material risk.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "TXRH_10K_2024_30.jpg",
+        "TXRH_10K_2024_31.jpg",
+        "DRI_10K_2024_22.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "The provision for credit losses in Retail Banking of PNC Financial Services Group increased consistently from 2018 through 2024 across the reported tables.",
+      "answer": "Refuted",
+      "explanation": "In 2018 the Retail Banking provision for credit losses was $373, which rose to $517 in 2019. However, it then fell to $396 in 2023 and further to $362 in 2024, showing the metric did not increase consistently across the period.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "PNC_10K_2019_51.jpg",
+        "PNC_10K_2024_54.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Boeing’s R&D expense growth in 2024 was mainly driven by the 777X program, while Axon’s R&D increase was due to higher headcount and compensation.",
+      "answer": "Supported",
+      "explanation": "Boeing disclosed that its 2024 R&D increase of $435 million was primarily driven by higher spending on the 777X program and enterprise product development investments. Axon’s report stated its R&D increase was due to more employees, higher wages, and stock-based compensation. This aligns with the statement.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "AXON_10K_2024_47.jpg",
+        "BA_10K_2024_32.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "question": "During 2020–2023, lululemon athletica inc.’s women’s category share declined continuously and the men’s business kept growing; by 2023, the primary customer group had shifted from women to men, and the company proposed targeted initiatives for the male customer segment.",
+      "answer": "Refuted",
+      "explanation": "The evidence from Lululemon’s 2020–2023 annual reports shows that the women’s category share declined gradually from 69% (2020) to 67% (2021), 65% (2022), and 64% (2023), while men’s revenue grew. However, women consistently remained the primary customer group, and there is no evidence that men overtook women as the main segment by 2023. The reports do mention targeted strategies and initiatives to grow the men’s business, but the statement that the primary customer group had shifted from women to men by 2023 is contradicted by the data.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "LULU_10K_2020_4.jpg",
+        "LULU_10K_2021_4.jpg",
+        "LULU_10K_2022_4.jpg",
+        "LULU_10K_2023_4.jpg"
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Boeing’s consolidated revenues in 2021 exceeded 2020 by more than $4 billion, primarily driven by increases in Commercial Airplanes and Global Services segments.",
+      "answer": "Supported",
+      "explanation": "Consolidated revenues rose from $58,158 million in 2020 to $62,286 million in 2021, an increase of $4,128 million. The narrative states the increase was mainly driven by higher revenues at Commercial Airplanes ($3,331 million) and Global Services ($785 million).",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "BA_10K_2021_28.jpg",
+        "BA_10K_2021_29.jpg"
+      ]
+    },
+    {
+      "id": 12,
+      "question": "KFC achieved a higher percentage increase in total unit count than Pizza Hut from 2023 to 2024 according to the disclosed data.",
+      "answer": "Supported",
+      "explanation": "The evidence shows KFC's total units increased from 10,296 in 2023 to 11,648 in 2024 (a 13% increase), while Pizza Hut's total units rose from 3,312 to 3,724 (a 12% increase), confirming KFC had a higher percentage increase.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "YUMC_10K_2024_75.jpg",
+        "YUMC_10K_2024_77.jpg"
+      ]
+    },
+    {
+      "id": 13,
+      "question": "In the 2023 annual reports, lululemon athletica inc. and Columbia Sportswear Company disclosed that their product sales structure or market demand showed significant seasonality, while Nike, Inc. stated its performance remained stable throughout the year.",
+      "answer": "Refuted",
+      "explanation": "The evidence shows that Lululemon emphasized that a large share of its profit was concentrated in the fourth quarter, and Columbia disclosed that nearly 60% of sales and 80% of operating income were realized in the second half of the year, both reflecting strong seasonality. Nike, however, stated that its revenue and profit fluctuate due to seasonality, product mix, geographic demand, and major events, and did not claim stability throughout the year. Therefore, the statement that Nike reported stable performance across the year is contradicted by the disclosures.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "LULU_10K_2023_8.jpg",
+        "LULU_10K_2023_14.jpg",
+        "COLM_10K_2023_10.jpg",
+        "COLM_10K_2023_25.jpg",
+        "NKE_10K_2023_17.jpg"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "PNC Financial Services Group reported four business segments including BlackRock in 2019, but only three segments excluding BlackRock in 2024 after adopting ASU 2023-07.",
+      "answer": "Supported",
+      "explanation": "The 2019 Business Segments Review lists four reportable segments: Retail Banking, Corporate & Institutional Banking, Asset Management Group, and BlackRock. The 2024 review, after adopting ASU 2023-07, lists only three reportable segments: Retail Banking, Corporate & Institutional Banking, and Asset Management Group, confirming that BlackRock is no longer included.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "PNC_10K_2019_50.jpg",
+        "PNC_10K_2024_53.jpg"
+      ]
+    },
+    {
+      "id": 15,
+      "question": "In both March 2021 and March 2023, the changes in goodwill were primarily attributed to impairment charges related to the V.F. Corporation’s Timberland reporting unit.",
+      "answer": "Refuted",
+      "explanation": "In March 2021, the increase in goodwill was primarily due to amounts recorded in connection with the Supreme acquisition of $1.25 billion, not impairment charges related to Timberland. In March 2023, the decrease in goodwill was due to $394.1 million of impairment charges related to the Supreme reporting unit, not Timberland. Therefore, the statement attributing changes in both years to impairment charges for Timberland is incorrect.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "VFC_10K_2021_35.jpg",
+        "VFC_10K_2023_35.jpg"
+      ]
+    },
+    {
+      "id": 17,
+      "question": "JPMorgan Chase’s textual disclosures for 2019 and 2020 both highlight management judgments on allowance for credit losses but differ in that the 2020 disclosures emphasize CECL adoption and pandemic-related uncertainty.",
+      "answer": "Supported",
+      "explanation": "JPMorgan Chase’s 2019 10-K emphasizes management judgment in determining the appropriateness of the allowance for credit losses, noting uncertainties tied to macroeconomic and political conditions. The 2020 10-K also highlights management judgment but additionally discloses the adoption of CECL on January 1, 2020 and explicitly discusses uncertainty from the COVID-19 pandemic. This confirms the stated difference.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "JPM_10K_2019_242.jpg",
+        "JPM_10K_2020_59.jpg",
+        "JPM_10K_2020_154.jpg"
+      ]
+    },
+    {
+      "id": 18,
+      "question": "In Ford Motor Company’s executive officer disclosures, John Lawler held the title of Chief Financial Officer continuously from 2022 to 2025 without any change in responsibilities.",
+      "answer": "Refuted",
+      "explanation": "In Ford’s 2023 executive officer disclosure (as of February 1, 2023), John Lawler is listed as Chief Financial Officer. In the 2024 disclosure, he remains Chief Financial Officer. However, in the 2025 disclosure, his title changes to Vice Chair and Chief Financial Officer, with the note that he received the additional title of Vice Chair in June 2024. This shows his responsibilities did change, contradicting the statement that he held the CFO role continuously without any change from 2022 to 2025.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "F_10K_2022_36.jpg",
+        "F_10K_2023_41.jpg",
+        "F_10K_2024_42.jpg"
+      ]
+    },
+    {
+      "id": 20,
+      "question": "Axon Enterprise’s retained earnings declined between 2019 and 2024, moving from positive to negative values.",
+      "answer": "Refuted",
+      "explanation": "Axon Enterprise’s retained earnings were $172,265 thousand (positive) in 2019 and increased to $812,014 thousand (still positive) by 2024. The evidence shows retained earnings grew rather than declined to negative values.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "AXON_10K_2020_48.jpg",
+        "AXON_10K_2024_58.jpg"
+      ]
+    },
+    {
+      "id": 21,
+      "question": "At the end of 2024, Tesla, Inc.’s cumulative return significantly exceeded Ford Motor Company, General Motors Company, and Rivian Automotive, Inc.. It was also the only company by 2024 that outperformed its respective benchmark index.",
+      "answer": "Supported",
+      "explanation": "By the end of 2024, Tesla’s cumulative return was well above $1,400 (starting from $100 in 2019), while Ford reached $133, GM $159, and Rivian only $13. Comparing against benchmarks: Ford ($133) and GM ($159) both underperformed the S&P 500 ($197) and Dow Jones Auto Parts 30 ($183). Rivian ($13) underperformed both the NASDAQ Composite ($124) and NASDAQ OMX Global Automobile ($90). Tesla, however, significantly outperformed its benchmark (NASDAQ Composite, which was under $300). Thus, Tesla not only exceeded Ford, GM, and Rivian but was also the only one to beat its index.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "F_10K_2024_43.jpg",
+        "GM_10K_2024_28.jpg",
+        "TSLA_10K_2024_34.jpg",
+        "RIVN_10K_2024_62.jpg"
+      ]
+    },
+    {
+      "id": 23,
+      "question": "In the 2022 backlog disclosures, REV Group, Inc., Oshkosh Corporation, and Blue Bird Corporation all reported their backlog in monetary terms.",
+      "answer": "Refuted",
+      "explanation": "The evidence shows that REV Group and Oshkosh reported their backlog in monetary terms ($4.23 billion for REV Group and $14.1 billion for Oshkosh in 2022). However, Blue Bird disclosed its backlog primarily in unit terms (5,000 buses as of October 1, 2022), not in monetary value. Therefore, the statement that all three companies reported backlog in monetary terms is contradicted.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "REVG_10K_2022_48.jpg",
+        "OSK_10K_2022_49.jpg",
+        "BLBD_10K_2022_31.jpg"
+      ]
+    },
+    {
+      "id": 24,
+      "question": "Wells Fargo had a larger workforce in 2024 than Bank of America, with more than 217,000 active employees compared to Bank of America’s approximately 213,000 employees.",
+      "answer": "Supported",
+      "explanation": "Wells Fargo’s 2024 10-K discloses approximately 217,000 active employees, while Bank of America’s 2024 10-K reports about 213,000 employees.Therefore, Wells Fargo indeed had a larger workforce than Bank of America in 2024.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "WFC_10K_2024_2.jpg",
+        "BAC_10K_2024_4.jpg"
+      ]
+    },
+    {
+      "id": 25,
+      "question": "PNC Financial Services Group’s loan-to-deposit ratio was approximately 76% in 2023 and declined in 2024.",
+      "answer": "Supported",
+      "explanation": "In 2023, PNC’s loans totaled 321,508 million while deposits were 421,418 million, giving a loan-to-deposit ratio of about 76.3%. In 2024, loans were 316,467 million and deposits 426,738 million, resulting in a ratio of about 74.2%, showing a decline.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "PNC_10K_2024_100.jpg"
+      ]
+    },
+    {
+      "id": 30,
+      "question": "Axon’s competition in connected cameras and digital evidence software primarily consists of less than five companies, with little fragmentation in the industry landscape.",
+      "answer": "Refuted",
+      "explanation": "The evidence lists numerous competitors in connected cameras and digital evidence management, including Motorola, Hikvision, NICE, Oracle, Hytera, and many others. It also explicitly describes the market as highly fragmented and competitive, contradicting the claim of fewer than five competitors and little fragmentation.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "AXON_10K_2024_6.jpg"
+      ]
+    },
+    {
+      "id": 33,
+      "question": "PNC reported consolidated total assets of approximately $426 billion at year-end 2024, which was lower than both Bank of America and M&T Bank’s reported consolidated totals.",
+      "answer": "Refuted",
+      "explanation": "PNC reported $560.0 billion in total assets at December 31, 2024. This is higher than M&T Bank’s $208.1 billion but lower than Bank of America’s multi-trillion-dollar consolidated assets. Therefore, the statement that PNC had approximately $426 billion and was lower than both banks is incorrect.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "PNC_10K_2024_50.jpg",
+        "MTB_10K_2024_120.jpg",
+        "BAC_10K_2024_93.jpg"
+      ]
+    },
+    {
+      "id": 34,
+      "question": "In 2024, Harley-Davidson, Inc.’s Harley-Davidson, Inc.’s LiveWire, Blue Bird Corporation, and General Motors Company all mentioned EV expansion in their annual reports, and Blue Bird Corporation disclosed specific EV sales figures, reporting deployment of more than 40,000 electric school buses since 2012.",
+      "answer": "Refuted",
+      "explanation": "All three companies (Harley-Davidson’s LiveWire, Blue Bird, and GM) mentioned EV expansion in their 2024 annual reports. However, Blue Bird disclosed delivering its 2,000th electric school bus in fiscal 2024, not more than 40,000 electric school buses. The 40,000 figure refers to alternative fuel-powered school buses (including propane and gasoline) since 2012, not electric buses. Therefore, the statement misrepresents Blue Bird’s disclosure.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "HOG_10K_2024_8.jpg",
+        "BLBD_10K_2024_7.jpg",
+        "GM_10K_2024_4.jpg"
+      ]
+    },
+    {
+      "id": 36,
+      "question": "The 2024 Domino’s risk disclosures indicate that U.S. franchisees are required to purchase food and products exclusively from Company supply chain centers without exception.",
+      "answer": "Refuted",
+      "explanation": "The 2024 Domino’s risk disclosures explicitly state that U.S. franchisees are not required to purchase food and products from the Company and may choose to purchase from outside suppliers, contradicting the claim of exclusivity.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "DPZ_10K_2024_15.jpg"
+      ]
+    },
+    {
+      "id": 37,
+      "question": "Nike, Inc., Deckers Outdoor Corporation, and lululemon athletica inc. all mentioned in their 2024 annual reports collaborating with athletes or consumers for testing or collecting feedback to guide product development.",
+      "answer": "Supported",
+      "explanation": "Nike’s 2024 annual report states that employee athletes and other athletes wear-test and evaluate products during the design and development process. Deckers highlights that its design and development process involves multiple rounds of samples for fit, dynamic or athlete testing, and also relies on consumer insights such as color, trend, material research, and market analysis. Lululemon emphasizes product innovation driven by guest (consumer) needs and insights, citing specific launches and feedback-driven expansions. Together, these confirm that all three companies mentioned collaborating with athletes or consumers for testing or feedback to guide product development.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "NKE_10K_2024_6.jpg",
+        "DECK_10K_2024_8.jpg",
+        "LULU_10K_2024_8.jpg"
+      ]
+    },
+    {
+      "id": 38,
+      "question": "As of 2024, M&T Bank’s Chief Information Security Officer has over 35 years of experience in financial services cybersecurity leadership, similar to the experience described for Fifth Third Bancorp’s CISO.",
+      "answer": "Refuted",
+      "explanation": "The evidence shows that M&T Bank’s CISO has over 20 years of experience in information security, while Fifth Third Bancorp’s CISO has over 35 years of experience. Therefore, the claim that M&T’s CISO has over 35 years, similar to Fifth Third, is contradicted by the disclosures.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "MTB_10K_2024_49.jpg",
+        "MTB_10K_2024_50.jpg",
+        "FITB_10K_2024_27.jpg",
+        "FITB_10K_2024_28.jpg"
+      ]
+    },
+    {
+      "id": 42,
+      "question": "Disclosures from Oshkosh Corporation’s 2021 to 2023 annual reports show that the NGDV contract required all vehicles to be battery electric, with no allowance for internal combustion engine models.",
+      "answer": "Refuted",
+      "explanation": "The disclosures from 2021 to 2023 consistently describe the NGDV contract as allowing both zero-emission battery electric vehicles (BEVs) and fuel-efficient internal combustion engine (ICE) vehicles. In 2021, Oshkosh noted that the design includes BEVs and ICEs, with flexibility to convert ICE to BEV in the future. In 2022, it reported that USPS ordered 50,000 vehicles, including 10,019 BEVs, and later anticipated 60,000 units with 45,000 BEVs. In 2023, the order mix was further updated to 35,000 BEVs and 15,000 ICE vehicles. This directly contradicts the claim that all vehicles were required to be battery electric with no allowance for ICE models.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "OSK_10K_2021_10.jpg",
+        "OSK_10K_2022_9.jpg",
+        "OSK_10K_2023_9.jpg"
+      ]
+    },
+    {
+      "id": 43,
+      "question": "General Dynamics Corporation’s cash and equivalents at year-end decreased from $1,913 million in 2023 to $1,697 million in 2024, as shown in the balance sheet and cash flow statement.",
+      "answer": "Supported",
+      "explanation": "The Consolidated Balance Sheet and the Consolidated Statement of Cash Flows both show cash and equivalents at year-end of $1,913 million in 2023 and $1,697 million in 2024, confirming the decrease.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "GD_10K_2024_56.jpg",
+        "GD_10K_2024_57.jpg"
+      ]
+    },
+    {
+      "id": 45,
+      "question": "In fiscal year 2024, Boeing’s total R&D expenditure exceeded the combined R&D expenditures of Honeywell and Axon.",
+      "answer": "Supported",
+      "explanation": "Boeing’s 2024 R&D expenditure was $3,812 million. Honeywell’s was $2,641 million and Axon’s was $442 million, totaling about $3,083 million. Since $3,812M > $3,083M, Boeing’s R&D exceeded the combined total.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "AXON_10K_2024_47.jpg",
+        "HON_10K_2024_21.jpg",
+        "BA_10K_2024_32.jpg"
+      ]
+    },
+    {
+      "id": 46,
+      "question": "V.F. Corporation reported a $1.0 billion drawdown in short-term borrowings in March 2020, followed by a net repayment of borrowings during March 2021.",
+      "answer": "Supported",
+      "explanation": "The March 2020 balance sheet notes that short-term borrowings increased primarily due to a $1.0 billion drawdown from VF’s $2.25 billion revolving credit facility. The March 2021 balance sheet states there was a decrease in short-term borrowings due to the net repayment of borrowings under the Global Credit Facility. Together, these confirm the statement that VF reported a $1.0 billion drawdown in March 2020 followed by a net repayment in March 2021.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "VFC_10K_2020_37.jpg",
+        "VFC_10K_2021_35.jpg"
+      ]
+    },
+    {
+      "id": 49,
+      "question": "Capital One’s 2024 sensitivity analysis assumed that negative interest rate scenarios were floored at 0%, consistent with its 2019 assumptions.",
+      "answer": "Refuted",
+      "explanation": "The 2019 disclosure shows that Capital One assumed negative interest rate scenarios would be floored at 0%. However, the 2024 disclosure explicitly states that in jurisdictions with negative policy rates, they do not floor interest rates at 0%. Thus, the 2024 assumption is inconsistent with 2019.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "COF_10K_2019_93.jpg",
+        "COF_10K_2024_115.jpg"
+      ]
+    },
+    {
+      "id": 50,
+      "question": "Boeing’s consolidated cash and cash equivalents increased from $12,691 million in 2023 to $13,801 million in 2024, consistent with the positive cash flow trend reported in its investing activities.",
+      "answer": "Refuted",
+      "explanation": "Boeing’s consolidated cash and cash equivalents did increase from $12,691 million in 2023 to $13,801 million in 2024, as shown in the balance sheet. However, the cash flow statement reports net cash used in investing activities of -$11,973 million in 2024, which is negative, not positive. Thus, the statement is contradicted.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BA_10K_2024_58.jpg",
+        "BA_10K_2024_59.jpg"
+      ]
+    },
+    {
+      "id": 53,
+      "question": "Starbucks attributed the 2020 revenue decline mainly to reduced labor productivity and COVID-19-related costs, while the 2024 margin decline was linked to wage investments and promotional activities.",
+      "answer": "Supported",
+      "explanation": "The 2020 narrative states the revenue decline was due to sales deleverage from reduced labor productivity and additional costs from COVID-19. The 2024 narrative states the margin decline was due to investments in wages/benefits and increased promotional activity, confirming the statement.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "SBUX_10K_2024_42.jpg",
+        "SBUX_10K_2020_32.jpg"
+      ]
+    },
+    {
+      "id": 56,
+      "question": "Axon’s 2020 annual report highlights catastrophic events like pandemics as operational risks, while its 2024 report expands to emphasize negative publicity as a strategic risk.",
+      "answer": "Supported",
+      "explanation": "The 2020 annual report explicitly lists catastrophic events, including the COVID-19 pandemic, as operational risks, while the 2024 annual report introduces negative publicity under strategic risks. This shows that 2024 expanded its risk disclosures beyond those noted in 2020.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "AXON_10K_2020_14.jpg",
+        "AXON_10K_2024_13.jpg"
+      ]
+    },
+    {
+      "id": 58,
+      "question": "In fiscal year 2023, Ralph Lauren Corporation’s quarterly dividend was lower than Nike, Inc.’s annual dividend per share but higher than V.F. Corporation’s annual dividend per share.",
+      "answer": "Refuted",
+      "explanation": "The evidence shows that in fiscal 2023 Ralph Lauren paid a quarterly dividend of $0.75 per share (annualized $3.00). Nike reported total dividends of $1.36 per share in fiscal 2023 ($1.35 on common stock plus $0.01 on preferred), which is lower than RL’s $3.00 annualized dividend, not higher. VF Corporation declared dividends of $1.81 per share in fiscal 2023, which is also lower than RL’s $0.75 quarterly ($3.00 annualized). Therefore, the statement is incorrect: RL’s dividend was higher than both Nike’s and VF’s, not lower than Nike’s and higher than VF’s.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "RL_10K_2023_126.jpg",
+        "NKE_10K_2023_79.jpg",
+        "VFC_10K_2023_37.jpg"
+      ]
+    },
+    {
+      "id": 60,
+      "question": "Bubba’s 33 reported a higher segment margin percentage than Darden’s Fine Dining segment in fiscal 2024.",
+      "answer": "Refuted",
+      "explanation": "In fiscal 2024, Bubba’s 33 reported a segment margin of 15.6%, while Darden’s Fine Dining segment reported 18.7%. Therefore, Bubba’s 33 margin was lower, not higher.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "TXRH_10K_2024_46.jpg",
+        "DRI_10K_2024_37.jpg"
+      ]
+    },
+    {
+      "id": 62,
+      "question": "Oshkosh Corporation’s 2021 to 2023 reports all confirmed that USPS had already committed to purchase 165,000 NGDVs, and the 2023 report disclosed that the company had completed delivery.",
+      "answer": "Refuted",
+      "explanation": "The evidence from Oshkosh Corporation’s 2021–2023 reports does not confirm that USPS had committed to purchase 165,000 NGDVs, nor that deliveries were completed in 2023. The 2021 report specifies that the contract allows for 50,000 to 165,000 units over 10 years, with an initial $482 million order for engineering and production preparation work, rather than a full commitment to 165,000 vehicles. Across the three years of disclosures, the only confirmed commitment was USPS’s first order for 50,000 vehicles in March 2022. The 2023 report further emphasized that USPS may ultimately order fewer units than expected, without indicating any commitment to 165,000 units or that deliveries had been completed. Therefore, the claim that USPS committed to 165,000 vehicles and that Oshkosh completed delivery by 2023 is directly contradicted by the reports.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "OSK_10K_2021_24.jpg",
+        "OSK_10K_2022_23.jpg",
+        "OSK_10K_2023_19.jpg"
+      ]
+    },
+    {
+      "id": 63,
+      "question": "Between 2023 and 2024, Axon Enterprise Inc. reported an increase in total assets that was larger in absolute value than the increase reported by Honeywell International Inc.",
+      "answer": "Refuted",
+      "explanation": "According to the evidence, Axon Enterprise Inc.’s total assets increased from $3,409,174 thousand in 2023 to $4,474,588 thousand in 2024, a rise of $1,065,414 thousand (~$1.07 billion). Honeywell International Inc.’s total assets increased from $61,525 million in 2023 to $75,196 million in 2024, a rise of $13,671 million (~$13.67 billion). Honeywell’s absolute increase was much larger than Axon’s, so the statement is contradicted by the data.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "AXON_10K_2024_58.jpg",
+        "HON_10K_2024_56.jpg"
+      ]
+    },
+    {
+      "id": 67,
+      "question": "Bank of America’s compensation and benefits expense increased from 2023 to 2024 and represented more than 70 percent of total noninterest expense in 2024.",
+      "answer": "Refuted",
+      "explanation": "Bank of America’s compensation and benefits expense increased from $38.3 billion in 2023 to $40.2 billion in 2024, but it represented 60 percent of total noninterest expense in 2024, not more than 70 percent.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BAC_10K_2024_30.jpg"
+      ]
+    },
+    {
+      "id": 68,
+      "question": "The annual reports of Crocs, Inc. consistently disclose HEYDUDE Brand’s primary manufacturing base as located in Vietnam for all years 2021 through 2024.",
+      "answer": "Refuted",
+      "explanation": "The evidence shows that for the HEYDUDE Brand, production was in China, not Vietnam. In the 2022 and 2023 disclosures, HEYDUDE Brand production is stated as being in China, while Crocs Brand production was in Vietnam. Therefore, the claim that HEYDUDE Brand’s primary manufacturing base was consistently in Vietnam for 2021–2024 is contradicted by the reports.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "CROX_10K_2022_10.jpg",
+        "CROX_10K_2024_10.jpg"
+      ]
+    },
+    {
+      "id": 72,
+      "question": "GE Aerospace’s diluted earnings per share in 2024 decreased compared to 2023, while RTX Corporation’s diluted EPS increased over the same period.",
+      "answer": "Supported",
+      "explanation": "GE Aerospace’s diluted EPS fell from $8.36 in 2023 to $5.99 in 2024, while RTX Corporation’s diluted EPS rose from $2.23 in 2023 to $3.55 in 2024, confirming the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "RTX_10K_2024_69.jpg",
+        "GE_10K_2024_39.jpg"
+      ]
+    },
+    {
+      "id": 73,
+      "question": "From Fiscal 2023 to Fiscal 2025, the share of revenues earned outside the U.S. for Ralph Lauren Corporation increased year by year,, aligning with the company’s continued emphasis on international expansion. This verifies that the company’s strategic narrative is consistent with its financial data.",
+      "answer": "Supported",
+      "explanation": "The evidence shows that revenues earned outside the U.S. increased year by year: 53% in Fiscal 2023, 55% in Fiscal 2024, and 57% in Fiscal 2025. This upward trend directly supports the statement that the share of revenues outside the U.S. rose annually. The accompanying disclosures emphasize international retail, wholesale, and digital commerce strategies in Europe and Asia, confirming that the company’s strategic focus on international expansion aligns with its financial data.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "RL_10K_2023_12.jpg",
+        "RL_10K_2024_11.jpg",
+        "RL_10K_2025_11.jpg"
+      ]
+    },
+    {
+      "id": 75,
+      "question": "In 2024 disclosures, both General Motors Company and Blue Bird Corporation identified infrastructure expansion as critical, with General Motors Company highlighting DC fast charging station development while Blue Bird Corporation emphasized the establishment of a new EV production facility.",
+      "answer": "Supported",
+      "explanation": "In the 2024 disclosures, Blue Bird reported opening a new Electric Vehicle Build-Up Center in Fort Valley, Georgia, explicitly highlighting the expansion of EV production facilities. GM emphasized infrastructure expansion through its collaboration with EVgo and other partners to build 2,850 DC fast charging stalls in 2024 and its role in a joint venture aiming to install at least 30,000 charging units. Both companies clearly identified infrastructure expansion as critical, though with different focal points—production capacity for Blue Bird and charging network development for GM.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "BLBD_10K_2024_12.jpg",
+        "GM_10K_2024_4.jpg"
+      ]
+    },
+    {
+      "id": 76,
+      "question": "In its 2024 annual report, Yum China reported having two main reportable segments, KFC and Pizza Hut, while Shake Shack in its 2024 annual report presented performance metrics like same-Shack sales instead of segment reporting.",
+      "answer": "Supported",
+      "explanation": "Yum China’s 2024 annual report explicitly states it has two reportable segments: KFC and Pizza Hut. Shake Shack’s 2024 annual report defines metrics such as same-Shack sales, average unit volume, and system-wide sales, but does not report separate operating segments.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "SHAK_10K_2024_55.jpg",
+        "YUMC_10K_2024_66.jpg"
+      ]
+    },
+    {
+      "id": 77,
+      "question": "General Dynamics Corporation’s consolidated revenue in 2024 increased by more than $5.4 billion compared to 2023, representing growth across all operating segments.",
+      "answer": "Supported",
+      "explanation": "The evidence shows consolidated revenue rose from $42,272 million in 2023 to $47,716 million in 2024, an increase of $5,444 million (greater than $5.4 billion). The text further confirms growth across all operating segments.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "GD_10K_2024_34.jpg",
+        "GD_10K_2024_35.jpg"
+      ]
+    },
+    {
+      "id": 78,
+      "question": "In 2023, both Capital One and Citi assign the Chief Technology Risk Officer (CTRO) the responsibility for implementing enterprise-wide cybersecurity training programs.",
+      "answer": "Refuted",
+      "explanation": "Capital One’s 2023 annual report assigns the Chief Technology Risk Officer (CTRO) responsibility for overseeing cybersecurity risks, but training programs are managed more broadly across the enterprise. Citi’s 2023 disclosures attribute cybersecurity training responsibilities to the Chief Information Security Office rather than the CTRO. Thus, the claim that both companies assign CTROs direct responsibility for implementing enterprise-wide training programs is contradicted by the evidence.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "COF_10K_2023_45.jpg",
+        "COF_10K_2023_46.jpg",
+        "C_10K_2023_119.jpg",
+        "C_10K_2023_120.jpg"
+      ]
+    },
+    {
+      "id": 80,
+      "question": "Citigroup’s strategic refresh in 2021 included plans for exiting certain international consumer banking markets, which was subsequently reclassified into Legacy Franchises by 2022.",
+      "answer": "Supported",
+      "explanation": "The 2021 10-K describes a strategic refresh that included planned exits from certain international consumer banking markets. The 2022 10-K then introduced a new reporting structure with 'Legacy Franchises' to capture these exited markets, confirming the linkage between the strategic refresh and the reclassification.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "C_10K_2021_5.jpg",
+        "C_10K_2021_6.jpg",
+        "C_10K_2022_23.jpg"
+      ]
+    },
+    {
+      "id": 81,
+      "question": "In 2024, Domino’s amortization expense for capitalized software exceeded its debt issuance cost amortization by more than $25 million.",
+      "answer": "Supported",
+      "explanation": "The notes show 2024 amortization expense for capitalized software was $31.9 million, while debt issuance cost amortization was $5.3 million. The difference of about $26.6 million is greater than $25 million, confirming the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "DPZ_10K_2024_62.jpg"
+      ]
+    },
+    {
+      "id": 85,
+      "question": "Capital One’s 2023 annual report describes the use of a three lines of defense model for cybersecurity risk management, while Citi’s 2023 report does not mention such a structure.",
+      "answer": "Refuted",
+      "explanation": "Capital One’s 2023 annual report explicitly mentions managing cybersecurity risk using a three lines of defense model. Citi’s 2023 report also describes its cybersecurity risk management program as built on three lines of defense. Therefore, the statement that Citi does not mention such a structure is contradicted by the evidence.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "COF_10K_2023_44.jpg",
+        "COF_10K_2023_45.jpg",
+        "C_10K_2023_119.jpg",
+        "C_10K_2023_120.jpg"
+      ]
+    },
+    {
+      "id": 86,
+      "question": "Harley-Davidson, Inc.’s LiveWire was introduced in 2019 as Harley-Davidson, Inc.’s first electric motorcycle and was only established as an independent brand in 2022, while also owning independent manufacturing facilities to produce motorcycles.",
+      "answer": "Refuted",
+      "explanation": "The evidence shows that LiveWire was introduced in 2019 as Harley-Davidson’s first electric motorcycle and was established as an independent brand in 2021, not 2022. At the same time, the annual reports clearly state that LiveWire does not have independent manufacturing facilities, with its motorcycles produced and assembled by HDMC. Therefore, the statement is inconsistent with the facts.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "HOG_10K_2019_4.jpg",
+        "HOG_10K_2021_4.jpg",
+        "HOG_10K_2022_7.jpg",
+        "HOG_10K_2022_8.jpg",
+        "HOG_10K_2023_8.jpg"
+      ]
+    },
+    {
+      "id": 87,
+      "question": "Kontoor Brands, Inc.’s strategy disclosure shows that around 80% of Wrangler’s revenue comes from the U.S., indicating limited international diversification; in contrast, Levi Strauss & Co and PVH Corp. emphasize global expansion in their strategies.",
+      "answer": "Refuted",
+      "explanation": "In Kontoor Brands, Inc.’s 2024 strategy disclosure, it explicitly states: 'Approximately 90% of Wrangler® revenues are in the U.S., and thus Wrangler® has many international growth opportunities, particularly in Europe.' This contradicts the statement’s claim of 'around 80%,' as the actual figure is closer to 90%. Meanwhile, Levi Strauss & Co.’s 2024 strategy excerpt emphasizes global expansion, noting plans to 'accelerate our global reach' and strengthen categories worldwide. PVH Corp.’s 2024 PVH+ Plan likewise highlights that the strategy is 'activated in the regions … around the world,' underscoring its focus on global growth for Calvin Klein and Tommy Hilfiger. Therefore, the statement is refuted: Wrangler’s U.S. concentration is misrepresented, though Levi Strauss & Co. and PVH Corp. do emphasize global expansion.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "KTB_10K_2024_6.jpg",
+        "LEVI_10K_2024_9.jpg",
+        "PVH_10K_2024_11.jpg"
+      ]
+    },
+    {
+      "id": 88,
+      "question": "General Dynamics Corporation disclosed that revenue recognition in its defense segment is primarily based on customer acceptance upon delivery of completed aircraft.",
+      "answer": "Refuted",
+      "explanation": "The evidence states that in the defense segment, revenue is recognized over time as work progresses using costs incurred to date relative to total estimated costs at completion, not primarily upon customer acceptance of delivered aircraft.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "GD_10K_2024_33.jpg",
+        "GD_10K_2024_34.jpg"
+      ]
+    },
+    {
+      "id": 92,
+      "question": "Harley-Davidson, Inc. and REV Group, Inc. both emphasized in their 2023 reports that consumer acceptance of electric vehicles remains uncertain, but Harley-Davidson, Inc. linked this directly to Harley-Davidson, Inc.’s LiveWire limited design and production experience.",
+      "answer": "Supported",
+      "explanation": "Harley-Davidson in its 2023 report emphasized the uncertainty of consumer acceptance of electric vehicles, explicitly linking it to LiveWire’s limited experience in designing, testing, manufacturing, marketing, and selling electric motorcycles, which could lead to delays and unmet customer expectations. Meanwhile, REV Group in its 2023 report also highlighted risks related to changing customer preferences and the uncertainty of acceptance for new technologies such as electric vehicles. This shows that both companies emphasized the uncertainty of consumer acceptance of electric vehicles, while Harley-Davidson directly tied it to LiveWire’s limited experience.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "HOG_10K_2023_13.jpg",
+        "HOG_10K_2023_18.jpg",
+        "REVG_10K_2023_26.jpg"
+      ]
+    },
+    {
+      "id": 93,
+      "question": "Boeing’s Commercial Airplanes backlog increased between 2020 and 2021, but decreased between 2023 and 2024.",
+      "answer": "Supported",
+      "explanation": "The Commercial Airplanes backlog rose from $281,588 million in 2020 to $296,882 million in 2021, showing an increase. It then declined from $440,507 million in 2023 to $435,175 million in 2024, showing a decrease.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BA_10K_2021_33.jpg",
+        "BA_10K_2024_33.jpg"
+      ]
+    },
+    {
+      "id": 94,
+      "question": "The annual report indicates that Boeing experienced no significant disruptions to its commercial aircraft production in 2024 despite labor strikes and supply chain instability.",
+      "answer": "Refuted",
+      "explanation": "The 2024 annual report (page 9) states that a labor strike in November 2024 halted production of commercial aircraft other than the 787, as well as certain Defense, Space & Security products. It also highlights supply chain instability. This shows Boeing did experience significant production disruptions, contradicting the statement.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "BA_10K_2024_11.jpg"
+      ]
+    },
+    {
+      "id": 95,
+      "question": "Based on the 2024 risk factor sections, Shake Shack, Inc. reported that their revenue is substantially derived from operations in China, similar to Yum China Holdings, Inc.",
+      "answer": "Refuted",
+      "explanation": "The 2024 risk factors for Shake Shack, Inc. do not mention any revenue from operations in China, while Yum China Holdings, Inc.'s 2024 risk factors explicitly state that substantially all of their revenue is derived from operations in China. This contradicts the statement.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "YUMC_10K_2024_24.jpg",
+        "YUMC_10K_2024_25.jpg",
+        "SHAK_10K_2024_20.jpg",
+        "SHAK_10K_2024_21.jpg"
+      ]
+    },
+    {
+      "id": 96,
+      "question": "In fiscal 2023, both lululemon athletica inc. and Columbia Sportswear Company disclosed that a substantial portion of their annual operating profit was concentrated in the first half of the year.",
+      "answer": "Refuted",
+      "explanation": "Lululemon’s 2023 disclosure shows that a large share of its operating profit is typically generated in the fourth quarter, not the first half of the year. Columbia’s 2023 disclosure indicates that nearly 80% of its operating income was realized in the second half of the year. Both companies clearly highlight concentration in the latter part of the year, contradicting the statement that operating profit was concentrated in the first half.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "LULU_10K_2023_8.jpg",
+        "COLM_10K_2023_25.jpg"
+      ]
+    },
+    {
+      "id": 97,
+      "question": "In 2024, Lockheed Martin disclosed that subcontractors are exempt from implementing security controls or reporting cybersecurity incidents to the company.",
+      "answer": "Refuted",
+      "explanation": "The 2024 annual report explicitly requires subcontractors to implement security controls, comply with DFARS, self-report costs to the U.S. Government, and notify Lockheed Martin of cybersecurity incidents. This directly contradicts the claim that subcontractors are exempt.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "LMT_10K_2024_22.jpg",
+        "LMT_10K_2024_23.jpg"
+      ]
+    },
+    {
+      "id": 99,
+      "question": "Between 2019 and 2024, the largest third-party manufacturer for Crocs, Inc. Brand consistently operated in Vietnam and accounted for more than 40% of production share each year.",
+      "answer": "Refuted",
+      "explanation": "In 2019, the largest third-party manufacturer operated in both Vietnam and China, not solely in Vietnam; moreover, in that year and in 2021, its production shares were approximately 38% and 34%, both below 40%. Therefore, the claim that between 2019 and 2024 Crocs Brand’s largest third-party manufacturer consistently operated only in Vietnam and accounted for more than 40% of production each year is not valid.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "CROX_10K_2019_7.jpg",
+        "CROX_10K_2022_10.jpg",
+        "CROX_10K_2024_10.jpg"
+      ]
+    },
+    {
+      "id": 100,
+      "question": "Starbucks’ diluted earnings per share (EPS) fell to $3.31 in fiscal 2024, primarily due to operating margin contraction from 16.3% to 15.0%.",
+      "answer": "Supported",
+      "explanation": "The evidence shows that Starbucks’ diluted EPS declined from $3.58 in fiscal 2023 to $3.31 in fiscal 2024, and the operating margin decreased from 16.3% to 15.0%, indicating the EPS drop was primarily driven by margin contraction.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "SBUX_10K_2024_39.jpg",
+        "SBUX_10K_2024_40.jpg"
+      ]
+    },
+    {
+      "id": 103,
+      "question": "Both lululemon athletica inc. and Nike, Inc. in fiscal 2023 required a minimum of 24 months of store operation before including results in comparable store sales calculations.",
+      "answer": "Refuted",
+      "explanation": "Lululemon requires that stores must have been open for at least 12 full fiscal months, not 24, to be included in comparable store sales. Nike also requires stores to have been open for at least 1 year (12 months), along with conditions regarding changes in square footage and repositioning. Therefore, neither company applies a 24-month requirement, making the statement incorrect.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "LULU_10K_2023_33.jpg",
+        "NKE_10K_2023_33.jpg"
+      ]
+    },
+    {
+      "id": 104,
+      "question": "Nike, Inc. and lululemon athletica inc. in fiscal 2023 disclosed that their definitions of comparable store sales are fully standardized across the retail industry and directly comparable to peers.",
+      "answer": "Refuted",
+      "explanation": "The evidence from both Lululemon’s 2023 annual report and Nike’s 2023 annual report explicitly states that their comparable sales (or comparable store sales) measures may not be equivalent or comparable to similarly titled measures reported by other companies. ",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "LULU_10K_2023_34.jpg",
+        "NKE_10K_2023_23.jpg"
+      ]
+    },
+    {
+      "id": 105,
+      "question": "Darden Restaurants, Inc. 2024 annual report stated that its insurance premiums were expected to decrease due to lower claims, unlike Texas Roadhouse which anticipated higher costs.",
+      "answer": "Refuted",
+      "explanation": "The 2024 annual report excerpt for Darden Restaurants, Inc. indicates that insurance premiums and claim costs may increase due to higher claims and decreased insurance availability, not decrease. Texas Roadhouse also cited rising indirect labor-related costs. Therefore, the statement is contradicted by the evidence.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "DRI_10K_2024_18.jpg",
+        "TXRH_10K_2024_26.jpg"
+      ]
+    },
+    {
+      "id": 107,
+      "question": "The Bank of America Corporation’s disclosures confirm that all subordinated notes issued in 2020 carry floating interest rates only, unlike 2019 which included fixed rates.",
+      "answer": "Refuted",
+      "explanation": "The 2020 evidence shows Bank of America Corporation had subordinated notes with fixed rates of 4.89% and floating rates of 1.15%, while Bank of America, N.A. also had fixed subordinated notes at 6.00%. Thus, not all subordinated notes in 2020 were floating, contradicting the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BAC_10K_2020_139.jpg",
+        "BAC_10K_2020_140.jpg"
+      ]
+    },
+    {
+      "id": 109,
+      "question": "Between 2018 and 2022, tax-exempt interest consistently reduced Truist Financial Corporation’s provision for income taxes by more than 2% of income before taxes each year.",
+      "answer": "Refuted",
+      "explanation": "The evidence shows tax-exempt interest reduced the provision by (2.2%) in 2018, but only (1.6%) in 2022. Since the reduction was not consistently more than 2% each year between 2018 and 2022, the statement is contradicted.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "TFC_10K_2024_137.jpg",
+        "TFC_10K_2019_122.jpg"
+      ]
+    },
+    {
+      "id": 112,
+      "question": "In their 2024 annual report energy-related disclosures, Lucid Group, Inc. highlighted the integration of energy storage products and solar systems, while Tesla, Inc. emphasized the application of bi-directional charging technology, showing that both companies view energy expansion as a strategic priority.",
+      "answer": "Refuted",
+      "explanation": "Based on the annual report excerpts, Lucid emphasized bi-directional charging technology through its Wunderbox system, while Tesla focused on energy storage products and solar energy systems. The statement incorrectly swaps their focuses, so it is contradicted by the evidence.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "LCID_10K_2024_11.jpg",
+        "TSLA_10K_2024_7.jpg"
+      ]
+    },
+    {
+      "id": 113,
+      "question": "Capital One and Citigroup both completed major acquisitions in 2024, with Capital One acquiring Discover and Citigroup finalizing the purchase of a European retail bank.",
+      "answer": "Refuted",
+      "explanation": "Evidence confirms that Capital One entered into a merger agreement to acquire Discover in 2024. However, Citigroup’s 2024 filings emphasize divestitures and preparation for an IPO of its Mexico Consumer/SBMM operations, with no disclosure of any acquisition of a European retail bank. Therefore, the part of the statement concerning Citigroup is incorrect, making the overall statement refuted.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "C_10K_2024_7.jpg",
+        "COF_10K_2024_5.jpg"
+      ]
+    },
+    {
+      "id": 114,
+      "question": "Between 2019 and 2024, Boeing reported net income attributable to shareholders in at least one fiscal year.",
+      "answer": "Refuted",
+      "explanation": "The evidence from Boeing’s Consolidated Statements of Operations (2019–2024) shows that 'Net loss attributable to Boeing Shareholders' is negative in every year: 2019 (-$636m), 2020 (-$11,873m), 2021 (-$4,202m), 2022 (-$4,935m), 2023 (-$2,222m), and 2024 (-$11,817m). Therefore, Boeing did not report net income attributable to shareholders in any year during this period.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BA_10K_2021_60.jpg",
+        "BA_10K_2024_56.jpg"
+      ]
+    },
+    {
+      "id": 115,
+      "question": "Domino’s Pizza reported total capitalized software of $155,025 thousand in 2024, which included $51.9 million not yet placed in service by December 29, 2024.",
+      "answer": "Supported",
+      "explanation": "The consolidated balance sheet for 2024 reports total capitalized software net at $155,025 thousand. The accompanying note states that as of December 29, 2024, the company had $51.9 million of capitalized software not yet placed in service. Together, these disclosures confirm the statement.",
+      "subtype": "Numerical and Textual Fact Verify",
+      "evidence_pages": [
+        "DPZ_10K_2024_55.jpg",
+        "DPZ_10K_2024_62.jpg"
+      ]
+    },
+    {
+      "id": 120,
+      "question": "In both 2019 and 2024, Bank of America’s liquidity risk management framework emphasized decentralization, with each line of business managing liquidity independently under both expected and stressed conditions.",
+      "answer": "Refuted",
+      "explanation": "Bank of America’s annual report disclosures for both 2019 and 2024 describe a centralized approach to funding and liquidity management, which enhances monitoring, maximizes access to funding, and supports timely responses. Neither year indicates a decentralized framework or independent liquidity management by business lines.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "BAC_10K_2019_53.jpg",
+        "BAC_10K_2024_53.jpg"
+      ]
+    },
+    {
+      "id": 122,
+      "question": "The effective tax rate of Bank of America Corporation, calculated as income tax expense divided by income before income taxes, was lowest in 2023 compared to 2022 and 2024.",
+      "answer": "Supported",
+      "explanation": "In 2022, the effective tax rate was 3,441/30,969 ≈ 11.1%. In 2023, it was 1,827/28,342 ≈ 6.4%. In 2024, it was 2,122/29,254 ≈ 7.3%. The lowest rate occurred in 2023, confirming the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BAC_10K_2024_92.jpg"
+      ]
+    },
+    {
+      "id": 123,
+      "question": "Equity Markets revenue of Citigroup, Inc. in 2024 grew by more than 25% year-over-year, driven partly by higher volatility and client activity levels.",
+      "answer": "Supported",
+      "explanation": "Equity Markets revenue increased from $4,037m in 2023 to $5,086m in 2024, a 26% year-over-year growth. The accompanying text confirms this growth was driven by higher volatility and increased client activity levels.",
+      "subtype": "Numerical and Textual Fact Verify",
+      "evidence_pages": [
+        "C_10K_2024_21.jpg",
+        "C_10K_2024_22.jpg"
+      ]
+    },
+    {
+      "id": 125,
+      "question": "In 2022, REV Group, Inc., Oshkosh Corporation, and Blue Bird Corporation all stated that their backlog included government-related contracts.",
+      "answer": "Refuted",
+      "explanation": "REV Group, Inc. disclosed that its backlog may include orders from federal, state, and local government bodies, and Oshkosh Corporation also indicated in its backlog definition and disclosure that it contains Department of Defense contracts. However, Blue Bird Corporation’s disclosures only discussed the size of its backlog, the impact of supply chain disruptions, and rising costs on backlog, without stating that it included government-related contracts. Therefore, the claim that all three companies in 2022 stated their backlog included government-related contracts is incorrect.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "REVG_10K_2022_26.jpg",
+        "OSK_10K_2022_50.jpg",
+        "BLBD_10K_2022_31.jpg"
+      ]
+    },
+    {
+      "id": 127,
+      "question": "Starbucks’s 2020 and 2024 annual reports both cite the Global Coffee Alliance as a factor affecting Channel Development revenues, but only the 2024 report mentions product SKU optimization.",
+      "answer": "Supported",
+      "explanation": "The 2020 Starbucks report mentions the Global Coffee Alliance but not SKU optimization, while the 2024 Starbucks report mentions both the Global Coffee Alliance and product SKU optimization, supporting the statement.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "SBUX_10K_2020_34.jpg",
+        "SBUX_10K_2024_44.jpg"
+      ]
+    },
+    {
+      "id": 128,
+      "question": "Darden Restaurants’ total assets increased from less than $6 billion in fiscal 2019 to over $11 billion in fiscal 2024.",
+      "answer": "Supported",
+      "explanation": "The evidence shows Darden Restaurants had total assets of $5,892.8 million in fiscal 2019 (less than $6 billion) and $11,323.0 million in fiscal 2024 (over $11 billion), confirming the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "DRI_10K_2024_51.jpg",
+        "DRI_10K_2020_55.jpg"
+      ]
+    },
+    {
+      "id": 130,
+      "question": "Nike, Inc.’s revenue growth rate from 2020 to 2023 accelerated year by year, indicating strengthening sales momentum.",
+      "answer": "Refuted",
+      "explanation": "Evidence shows that Nike’s revenue growth from 2020 to 2023 did not accelerate year by year. In fiscal 2020, revenue was $37.4 billion, a year-over-year decline; in fiscal 2021, revenue recovered to $44.5 billion, representing 19% growth; by fiscal 2023, Nike reported actual revenue of $51.2 billion, up 10% year-over-year, or 16% on a currency-neutral basis. The 2023 annual report also noted that growth had slowed compared to prior years due to higher product costs, increased markdowns, and unfavorable foreign exchange impacts. This indicates that growth momentum did not continuously accelerate but instead weakened in 2023.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "NKE_10K_2020_29.jpg",
+        "NKE_10K_2021_30.jpg",
+        "NKE_10K_2023_31.jpg"
+      ]
+    },
+    {
+      "id": 133,
+      "question": "In their 2024 annual reports, both JPMorgan Chase and Bank of America highlighted employee engagement survey participation rates, with Bank of America reporting 87% and JPMorgan Chase reporting over 90%.",
+      "answer": "Insufficient",
+      "explanation": "Bank of America’s 2024 annual report explicitly reported an 87% employee engagement survey participation rate. However, the JPMorgan Chase 2024 10-K does not provide specific engagement survey participation figures. Therefore, there is insufficient evidence to confirm or refute the claim that JPMorgan Chase reported over 90%.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "BAC_10K_2024_5.jpg"
+      ]
+    },
+    {
+      "id": 135,
+      "question": "GE Aerospace’s 2023 cash and cash equivalents were lower than RTX Corporation’s 2023 figure.",
+      "answer": "Refuted",
+      "explanation": "GE Aerospace reported cash and cash equivalents of $15,204 million in 2023, while RTX Corporation reported $6,587 million for the same year. GE's figure is higher than RTX's, so the statement is contradicted by the evidence.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "RTX_10K_2024_71.jpg",
+        "GE_10K_2024_40.jpg"
+      ]
+    },
+    {
+      "id": 137,
+      "question": "In both 2021 and 2024, Boeing’s Defense, Space & Security research and development expenses exceeded $900 million.",
+      "answer": "Refuted",
+      "explanation": "In 2021, Defense, Space & Security R&D expenses were $818 million, which is below $900 million. In 2024, they were $917 million, exceeding $900 million. Thus, the claim that both years exceeded $900 million is incorrect.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BA_10K_2021_32.jpg",
+        "BA_10K_2024_32.jpg"
+      ]
+    },
+    {
+      "id": 143,
+      "question": "Based on the 2024 annual report risk factors, Starbucks anticipates that the costs of opening new stores have consistently declined in recent years due to lower labor and material costs.",
+      "answer": "Refuted",
+      "explanation": "The 2024 annual report risk factors state that in recent years the costs of opening new stores have increased due to construction labor inflation and increased costs of materials and equipment, which directly contradicts the claim that costs have consistently declined.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "SBUX_10K_2024_20.jpg"
+      ]
+    },
+    {
+      "id": 144,
+      "question": "Between fiscal year 2022 and 2024, Fifth Third Bancorp reduced its full-time equivalent employees by more than 700.",
+      "answer": "Supported",
+      "explanation": "The 2022 annual report shows Fifth Third Bancorp had 19,319 full-time equivalent employees, while the 2024 report shows 18,616 employees. This represents a reduction of 703 employees, which is more than 700, confirming the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "FITB_10K_2022_4.jpg",
+        "FITB_10K_2024_4.jpg"
+      ]
+    },
+    {
+      "id": 145,
+      "question": "Truist Financial Corporation’s total number of offices decreased consistently from 2019 through 2021, reflecting integration efficiencies after the SunTrust merger",
+      "answer": "Supported",
+      "explanation": "The 10-K reports show Truist had 2,958 offices in 2019, 2,781 in 2020, and 2,517 in 2021, confirming a consistent decline each year following the SunTrust merger.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "TFC_10K_2019_8.jpg",
+        "TFC_10K_2020_51.jpg",
+        "TFC_10K_2021_50.jpg"
+      ]
+    },
+    {
+      "id": 146,
+      "question": "Boeing’s BCA backlog declined in 2024 compared to 2023, while cumulative deliveries across all airplane programs also decreased in the same year.",
+      "answer": "Supported",
+      "explanation": "The evidence shows BCA backlog decreased from $440,507 million in 2023 to $435,175 million in 2024. Deliveries also declined from 528 in 2023 to 348 in 2024 across all airplane programs. Both parts of the statement are confirmed.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "BA_10K_2024_35.jpg",
+        "BA_10K_2024_36.jpg"
+      ]
+    },
+    {
+      "id": 147,
+      "question": "Capital One’s 2023 annual report states that loans intended for sale are classified at amortized cost, while Citi’s 2023 report classifies them at fair value through earnings.",
+      "answer": "Refuted",
+      "explanation": "Capital One’s 2023 annual report states that loans held for sale are measured at the lower of cost or fair value, not amortized cost. Citi’s 2023 annual report confirms that loans held for sale, such as prime mortgage conforming loans, are classified at fair value with changes recorded in Other revenue. Therefore, the statement is incorrect for Capital One.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "COF_10K_2023_137.jpg",
+        "COF_10K_2023_138.jpg",
+        "C_10K_2023_153.jpg",
+        "C_10K_2023_154.jpg"
+      ]
+    },
+    {
+      "id": 149,
+      "question": "Starbucks reduced its long-term debt by more than $2 billion between fiscal 2020 and fiscal 2024.",
+      "answer": "Refuted",
+      "explanation": "According to the balance sheet data, Starbucks' long-term debt decreased from $14,659.6 million in 2020 to $14,319.5 million in 2024, a reduction of only about $340.1 million, which is far less than the claimed reduction of more than $2 billion.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "SBUX_10K_2020_52.jpg",
+        "SBUX_10K_2024_55.jpg"
+      ]
+    },
+    {
+      "id": 150,
+      "question": "The effective income tax rate for fiscal 2024 of Darden Restaurants increased compared to fiscal 2023, consistent with the management discussion on income taxes.",
+      "answer": "Supported",
+      "explanation": "The effective income tax rate rose from 12.2% in fiscal 2023 to 12.3% in fiscal 2024, and the management discussion explicitly notes this change, confirming the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "DRI_10K_2024_34.jpg",
+        "DRI_10K_2024_36.jpg"
+      ]
+    },
+    {
+      "id": 152,
+      "question": "Axon Enterprise’s net income margin in 2024 exceeded that in 2023 despite a decline in gross margin percentage.",
+      "answer": "Supported",
+      "explanation": "In 2024, Axon Enterprise’s net income margin was 18.1% compared to 11.3% in 2023, while gross margin declined from 61.2% in 2023 to 59.6% in 2024. This confirms the statement.",
+      "subtype": "Numerical Fact Verify",
+      "evidence_pages": [
+        "AXON_10K_2024_44.jpg"
+      ]
+    },
+    {
+      "id": 154,
+      "question": "Both Citigroup and Capital One highlighted technology modernization and digital strategy as central priorities in their 2024 annual reports.",
+      "answer": "Supported",
+      "explanation": "Citigroup’s 2024 10-K emphasizes investments in technology and platform modernization as part of its transformation efforts, while Capital One’s 2024 10-K discusses acquisitions and strategies to strengthen digital platforms. Both highlight technology modernization and digital strategy as central priorities.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "C_10K_2024_7.jpg",
+        "COF_10K_2024_6.jpg"
+      ]
+    },
+    {
+      "id": 155,
+      "question": "Yum China Holdings, Inc. and Shake Shack Inc. both explicitly disclose using ISO 27001 standards as part of their cybersecurity risk management systems in their 2024 annual reports.",
+      "answer": "Refuted",
+      "explanation": "The statement claims that both Yum China Holdings, Inc. and Shake Shack Inc. disclosed using ISO 27001 standards in their 2024 annual reports. The evidence shows that Yum China explicitly stated it has maintained ISO/IEC 27001 certification since 2018, while Shake Shack only mentioned following the NIST Cybersecurity Framework and did not mention ISO 27001. Therefore, because only one of the two companies disclosed using ISO 27001, the statement is refuted.",
+      "subtype": "Textual Fact Verify",
+      "evidence_pages": [
+        "YUMC_10K_2024_62.jpg",
+        "SHAK_10K_2024_47.jpg",
+        "SHAK_10K_2024_48.jpg"
+      ]
+    }
+  ]
+}

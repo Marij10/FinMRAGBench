@@ -61,7 +61,9 @@ async def search1(
 def arg_parse():
     import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument("--industry", type=str, default='None', help="")
+    parser.add_argument("--industry", type=str, default='None',
+                        help="Industries to load: 'None' for all, one key, or a comma-separated list, "
+                             "e.g. AerospaceDefense,Apparel,Automobile,Restaurants,Bank")
     parser.add_argument("--port", type=int, default=8112, help="") #8111多模态，8222文本
     args = parser.parse_args()
     return args
