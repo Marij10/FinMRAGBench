@@ -29,6 +29,15 @@ from inference_prompt import (
 )
 from utils.overall_evaluator import eval_search2
 
+EXPERIMENT_TYPES = ('vanilla_rag', 'gold_rag', 'react', 'tooluse', 'vidorag', 'text_rag', 'text_gold_rag')
+
+# Setup A: evidence pages are given as PDF text instead of page images. The task
+# prompts are unchanged; this note tells the model how the evidence is supplied.
+TEXT_EVIDENCE_NOTE = ("The pages below are given as text extracted from the PDF filings instead of page images. "
+                      "Treat the text of each page as the content of that page; tables keep one row per line, "
+                      "with columns separated by spaces.")
+EMPTY_PAGE_TEXT = "[No extractable text on this page]"
+
 
 def extract_json_from_response(response):
     """Extract json data from API response"""
@@ -81,12 +90,17 @@ class MMRAG:
                 check_vlm="Qwen/Qwen3-VL-8B-Instruct",
                 max_steps=10,
                 annotation_dir=None,
-                results_root=None
+                results_root=None,
+                max_samples=None,
+                text_dir_prefix='ppocr'
                 ):
-        if experiment_type not in ('vanilla_rag', 'gold_rag', 'react', 'tooluse', 'vidorag'):
+        if experiment_type not in EXPERIMENT_TYPES:
             raise ValueError(f"Unsupported experiment type: {experiment_type}")
         if workers_num < 1 or topk < 1 or max_steps < 0:
             raise ValueError("workers_num and topk must be positive; max_steps must be nonnegative")
+        if max_samples is not None and max_samples < 1:
+            raise ValueError("max_samples must be positive")
+        self.max_samples = max_samples
         self.experiment_type = experiment_type
         self.workers_num = workers_num
         self.top_k = topk
@@ -103,6 +117,8 @@ class MMRAG:
 
         self.dataset_dir = os.path.join(PROJECT_ROOT, 'FinMRAGAgent', 'data', dataset)
         self.img_dir = os.path.join(self.dataset_dir, "img")
+        # Page texts for the text experiments (setup A): <TICKER>_10K_<YEAR>_<PAGE>.txt
+        self.text_dir = os.path.join(self.dataset_dir, text_dir_prefix)
         # Annotation and result locations; defaults match the original layout.
         # A subset run points annotation_dir at e.g. data_bench_subset and
         # results_root at e.g. results_subset so it never mixes with full runs.
@@ -118,7 +134,7 @@ class MMRAG:
         self.base_url = base_url or 'http://127.0.0.1:8001/v1'
         self.check_url = check_url or 'http://127.0.0.1:8001/v1'
         self.vlm = None
-        if experiment_type in ('vanilla_rag', 'gold_rag', 'vidorag'):
+        if experiment_type in ('vanilla_rag', 'gold_rag', 'vidorag', 'text_rag', 'text_gold_rag'):
             from llms.llm import LLM
             self.vlm = LLM(model_name=generate_vlm, base_url=base_url)
 
@@ -137,6 +153,8 @@ class MMRAG:
 
         if experiment_type in ('vanilla_rag', 'gold_rag'):
             self.eval_func = self.vanilla_rag
+        elif experiment_type in ('text_rag', 'text_gold_rag'):
+            self.eval_func = self.text_rag
         elif experiment_type == 'vidorag':
             try:
                 from vidorag_agents import ViDoRAG_Agents
@@ -385,6 +403,84 @@ class MMRAG:
 
         return sample
 
+    # ============ setup A: text-only RAG ============
+    @staticmethod
+    def _page_image_name(node):
+        """Page id of a search result as the benchmark's image name, e.g. MCD_10K_2024_45.jpg."""
+        meta = node.get('node', {}).get('metadata', {})
+        name = meta.get('filename') or meta.get('file_name') or ''
+        return os.path.splitext(os.path.basename(name))[0] + '.jpg'
+
+    def _page_text(self, page_image_name):
+        path = os.path.join(self.text_dir, os.path.splitext(page_image_name)[0] + '.txt')
+        with open(path, 'r', encoding='utf-8') as f:
+            return f.read().strip()
+
+    def text_rag(self, sample):
+        """Same flow and task prompts as vanilla_rag/gold_rag, with page text instead of images.
+
+        text_rag retrieves with the text search service (BGE-M3 over page texts) and keeps
+        the first top_k distinct pages; text_gold_rag uses the annotated evidence pages.
+        """
+        llm = self.vlm
+        query = sample['question']
+        print("question: ", query)
+
+        if self.experiment_type == "text_rag":
+            recall_results = self.search(query, port=self.port)
+            pages, kept_nodes = [], []
+            for node in recall_results.get('source_nodes', []):
+                page = self._page_image_name(node)
+                if page == '.jpg' or page in pages:
+                    continue  # a page split into several chunks counts once
+                meta = dict(node.get('node', {}).get('metadata', {}))
+                meta['file_name'] = page
+                kept_nodes.append({'node': {'id_': node.get('node', {}).get('id_'), 'metadata': meta},
+                                   'score': node.get('score')})
+                pages.append(page)
+                if len(pages) == self.top_k:
+                    break
+            sample['recall_results'] = {'source_nodes': kept_nodes}
+            heading = "# Retrieved Documents"
+        else:  # text_gold_rag
+            pages = list(sample['evidence_pages'])
+            sample['recall_results'] = {'source_nodes': []}
+            heading = "# Golden Documents"
+        sample['recall_pages'] = pages
+
+        blocks, empty = [], 0
+        for page in pages:
+            text = self._page_text(page)
+            if not text:
+                empty += 1
+                text = EMPTY_PAGE_TEXT
+            blocks.append(f"## Page {os.path.splitext(page)[0]}\n{text}")
+        evidence = "\n\n".join(blocks)
+        sample['context_chars'] = len(evidence)
+        sample['empty_pages'] = empty
+
+        task_prompts = {
+            'table_generation': table_generation_infer_prompt,
+            'knowledge_reasoning': text_reasoning_infer_prompt1,
+            'numerical_reasoning': numerical_reasoning_infer_prompt,
+            'chart_generation': chart_generation_infer_prompt2,
+            'fact_verify': fact_verify_infer_prompt,
+        }
+        user_prompt = (task_prompts[self.task_type] + f"\n{heading}\n{TEXT_EVIDENCE_NOTE} "
+                       "Each page is named with the company name, year, and page number.\n\n"
+                       + evidence + "\n\n# Question: " + query)
+
+        if any(name in self.generate_vlm for name in ("Qwen", "InternVL", "Llama", "MiniCPM")):
+            response = llm.generate(query=user_prompt, image=[])
+        else:
+            max_try = 1 if "gemini" in self.generate_vlm else 5
+            response = safe_generate(llm, query=user_prompt, image_list=[], max_retries=max_try)
+
+        if not isinstance(response, str) or not response.strip():
+            raise ValueError("Generation returned an empty or non-text response")
+        sample['response'] = response
+        return sample
+
     def vidorag(self,sample):
         # query = sample['query']
 
@@ -506,6 +602,9 @@ class MMRAG:
             data = json.load(f)
         # data = data['examples']
         data = data['result']
+        if self.max_samples is not None:
+            # First N questions in annotation order; reruns resume within the same N.
+            data = data[:self.max_samples]
         if os.path.exists(self.output_file_path):
             results = []
             with open(self.output_file_path, "r", encoding="utf-8") as f:
@@ -558,7 +657,7 @@ def arg_parse():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dataset", type=str, default='FinanceReport', help="The name of dataset")
     parser.add_argument("--query_file", type=str, default='numerical_reasoning.json', help="The name of anno_file")
-    parser.add_argument("--experiment_type", type=str, default='vanilla_rag', choices=['vanilla_rag', 'gold_rag', 'react', 'tooluse', 'vidorag'], help="The type of experiment")
+    parser.add_argument("--experiment_type", type=str, default='vanilla_rag', choices=list(EXPERIMENT_TYPES), help="The type of experiment")
     parser.add_argument("--embed_model_name", type=str, default='BAAI/bge-m3', help="Legacy argument; configure embeddings on the search service")
     parser.add_argument("--workers_num", type=int, default=1, help="The number of workers")
     parser.add_argument("--topk", type=int, default=10, help="The number of topk")
@@ -586,6 +685,10 @@ def arg_parse():
                         help="Folder with the five annotation files (default: data_bench; subset: data_bench_subset)")
     parser.add_argument("--results_root", type=str, default=None,
                         help="Root folder for result files (default: results; use e.g. results_subset for subset runs)")
+    parser.add_argument("--max_samples", type=int, default=None,
+                        help="Only the first N questions of the task file (smoke tests)")
+    parser.add_argument("--text_dir_prefix", type=str, default='ppocr',
+                        help="Folder of page texts under data/<dataset> for text_rag and text_gold_rag")
     args = parser.parse_args()
     return args
 
@@ -615,6 +718,8 @@ if __name__ == "__main__":
         max_steps=args.max_steps,
         annotation_dir=args.annotation_dir,
         results_root=args.results_root,
+        max_samples=args.max_samples,
+        text_dir_prefix=args.text_dir_prefix,
     )
     # import pdb;pdb.set_trace()
 

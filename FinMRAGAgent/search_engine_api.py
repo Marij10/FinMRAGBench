@@ -23,12 +23,17 @@ app = FastAPI(
 # 全局变量，用于存储 SearchEngine 实例
 search_engine=None
 industry_name = None  # Also defined when launched through uvicorn module:app.
+# Folder of .node files under data/FinanceReport; None keeps SearchEngine's choice
+# from the model name (bge -> bge_ingestion_clean, colqwen -> colqwen_ingestion).
+node_dir_prefix = os.environ.get('FINMRAG_NODE_DIR') or None
 # 在应用启动时初始化 SearchEngine
 @app.on_event("startup")
 async def startup_event():
     global search_engine
     print("Initializing SearchEngine...")
-    search_engine = SearchEngine(dataset_dir, embed_model_name=os.environ.get('FINMRAG_EMBED_MODEL', 'vidore/colqwen2-v1.0'),industry=industry_name)
+    search_engine = SearchEngine(dataset_dir, node_dir_prefix=node_dir_prefix,
+                                 embed_model_name=os.environ.get('FINMRAG_EMBED_MODEL', 'vidore/colqwen2-v1.0'),
+                                 industry=industry_name)
     # search_engine = SearchEngine(dataset_dir, embed_model_name='<PROJECT_PATH>')
     # search_engine = SearchEngine(dataset_dir, embed_model_name='<PROJECT_PATH>',industry=industry_name)
     # search_engine = SearchEngine(dataset_dir, embed_model_name='<PROJECT_PATH>',industry=industry_name)
@@ -65,6 +70,15 @@ def arg_parse():
                         help="Industries to load: 'None' for all, one key, or a comma-separated list, "
                              "e.g. AerospaceDefense,Apparel,Automobile,Restaurants,Bank")
     parser.add_argument("--port", type=int, default=8112, help="") #8111多模态，8222文本
+    parser.add_argument("--embed_model", type=str, default=None,
+                        help="Embedding model; default: FINMRAG_EMBED_MODEL or vidore/colqwen2-v1.0. "
+                             "Setup A uses BAAI/bge-m3")
+    parser.add_argument("--node_dir_prefix", type=str, default=None,
+                        help="Folder of .node files under data/FinanceReport, e.g. bge_ingestion_pdftext "
+                             "(default: FINMRAG_NODE_DIR or chosen from the model name)")
+    parser.add_argument("--host", type=str, default="0.0.0.0",
+                        help="Address to listen on (upstream default 0.0.0.0); "
+                             "pass 127.0.0.1 to keep the service private to the machine")
     args = parser.parse_args()
     return args
 
@@ -74,5 +88,9 @@ if __name__ == "__main__":
         industry_name = None
     else:
         industry_name = args.industry
-    print(f"Starting server on port {args.port}")
-    uvicorn.run(app, host="0.0.0.0", port=args.port)
+    if args.embed_model:
+        os.environ['FINMRAG_EMBED_MODEL'] = args.embed_model
+    if args.node_dir_prefix:
+        node_dir_prefix = args.node_dir_prefix
+    print(f"Starting server on {args.host}:{args.port}")
+    uvicorn.run(app, host=args.host, port=args.port)

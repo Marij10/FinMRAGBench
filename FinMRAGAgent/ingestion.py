@@ -74,6 +74,12 @@ class Ingestion:
             documents = self.reader.load_file(Path(input_file),self.reader.file_metadata,self.reader.file_extractor)
             nodes = self.pipeline.run(documents=documents,num_workers=1, show_progress=False)
         else: # txt
+            if not Path(input_file).read_text(encoding='utf-8', errors='replace').strip():
+                # Page without a text layer: write an empty node list so the page is
+                # recorded as processed but can never be retrieved by text search.
+                with open(output_file, 'w') as json_file:
+                    json.dump([], json_file)
+                return True
             documents=self.reader.load_data(Path(input_file))
             nodes = self.pipeline.run(documents=documents, show_progress=False)
         nodes_json = [node.to_dict() for node in nodes]
@@ -102,21 +108,24 @@ class Ingestion:
     
 
 
+def arg_parse(argv=None):
+    import argparse
+    parser = argparse.ArgumentParser(
+        description="Embed page images or page texts into per-page .node files. "
+                    "Without arguments it runs the original ColQwen2 image ingestion.")
+    parser.add_argument("--dataset_dir", default=os.path.join('./data', 'FinanceReport'))
+    parser.add_argument("--input_prefix", default='img', help="'img' for page images, 'ppocr' for page texts")
+    parser.add_argument("--output_prefix", default='colqwen_ingestion',
+                        help="Folder for the .node files, e.g. bge_ingestion_pdftext for setup A")
+    parser.add_argument("--embed_model_name", default=os.environ.get('FINMRAG_EMBED_MODEL', 'vidore/colqwen2-v1.0'),
+                        help="Embedding model, e.g. BAAI/bge-m3 for setup A")
+    return parser.parse_args(argv)
+
+
 if __name__ == '__main__':
-    root_path = './data'
-    datasets = ['FinanceReport']
-    for dataset in datasets:
-        dataset_dir = os.path.join(root_path, dataset)
-
-        # select a embedding model
-        # ingestion = Ingestion(dataset_dir,input_prefix='img',output_prefix='colqwen_ingestion',embed_model_name='<PROJECT_PATH>') # colqwen2
-        ingestion = Ingestion(dataset_dir,input_prefix='img',output_prefix='colqwen_ingestion',embed_model_name=os.environ.get('FINMRAG_EMBED_MODEL', 'vidore/colqwen2-v1.0')) # colpali
-        # ingestion = Ingestion(dataset_dir,input_prefix='img',output_prefix='visrag_ingestion',embed_model_name='<PROJECT_PATH>') # visrag
-
-        # ingestion = Ingestion(dataset_dir,input_prefix='img',output_prefix='qwen3vl2b_ingestion',embed_model_name='<PROJECT_PATH>') # qwen3 vl
-        # run
-        ingestion.ingestion_multi_session()
-
-        # nohup python -u ingestion.py > ingestion_qwen_2B.log 2>&1 &
-        # nohup python -u ingestion.py > ingestion_qwen_8B.log 2>&1 &
-
+    # Original behaviour: python ingestion.py  (ColQwen2 over data/FinanceReport/img)
+    # Setup A:           python ingestion.py --input_prefix ppocr --output_prefix bge_ingestion_pdftext --embed_model_name BAAI/bge-m3
+    args = arg_parse()
+    ingestion = Ingestion(args.dataset_dir, input_prefix=args.input_prefix,
+                          output_prefix=args.output_prefix, embed_model_name=args.embed_model_name)
+    ingestion.ingestion_multi_session()
