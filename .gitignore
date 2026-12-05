@@ -36,3 +36,8 @@ Thumbs.db
 .codex/
 .agents/
 .aws/
+
+# MSc project additions
+results_*/
+CLAUDE.local.md
+.claude/settings.local.json
