@@ -1,8 +1,11 @@
 # FinMRAGBench pinned environment (Python 3.11, Linux x86_64)
-# Generated 2026-12-03 from upstream requirements.txt at commit 4a474ce, with two extra pins:
+# Generated 2026-12-03 from upstream requirements.txt at commit 4a474ce, with extra pins:
 #   colpali-engine==0.3.13   (last release on transformers 4.x; upstream leaves it unpinned -> 0.3.18 + transformers 5.x today)
 #   transformers==4.57.1
-# Status: dependency RESOLUTION checked only; not yet installed or run on a GPU.
+#   pyarrow==20.0.0          (datasets 2.14.4 uses pa.PyExtensionType, removed in Arrow 21.0.0)
+#   torch==2.6.0, torchvision==0.21.0   (transformers 4.57.1 refuses torch.load on torch < 2.6, CVE-2025-32434;
+#                            BAAI/bge-m3 main has only pytorch_model.bin; also triton 3.2.0, nvidia-cusparselt-cu12 0.6.2)
+# Status: installed and checked on 2026-12-19 (uv pip check, tests, BGE-M3 embedding on an L40S).
 # Install:  uv pip install -r requirements-lock-py311.txt   (or pip install -r ...)
 # vLLM goes in a SEPARATE environment (recent vLLM pins a much newer torch).
 
@@ -320,6 +323,8 @@ nvidia-cusparse-cu12==12.3.1.170
     # via
     #   nvidia-cusolver-cu12
     #   torch
+nvidia-cusparselt-cu12==0.6.2
+    # via torch
 nvidia-nccl-cu12==2.21.5
     # via torch
 nvidia-nvjitlink-cu12==12.4.127
@@ -376,7 +381,7 @@ psutil==7.2.2
     # via
     #   accelerate
     #   peft
-pyarrow==26.0.1
+pyarrow==20.0.0
     # via datasets
 pycocoevalcap==1.2
     # via -r ext/FinMRAGBench/requirements.txt
@@ -493,7 +498,7 @@ tokenizers==0.22.2
     # via
     #   sentence-transformers
     #   transformers
-torch==2.5.1
+torch==2.6.0
     # via
     #   -r ext/FinMRAGBench/requirements.txt
     #   accelerate
@@ -501,7 +506,7 @@ torch==2.5.1
     #   peft
     #   sentence-transformers
     #   torchvision
-torchvision==0.20.1
+torchvision==0.21.0
     # via
     #   -r ext/FinMRAGBench/requirements.txt
     #   colpali-engine
@@ -523,7 +528,7 @@ transformers==4.57.1
     #   colpali-engine
     #   peft
     #   sentence-transformers
-triton==3.1.0
+triton==3.2.0
     # via torch
 typer==0.29.3
     # via dashscope

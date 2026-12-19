@@ -33,6 +33,18 @@ Defaults are kept: a command written for the upstream code behaves as before.
   (temperature 0, max_tokens 2048). New options `--max_samples` and `--text_dir_prefix`.
 - Tests: `tests/test_subset.py`, `tests/test_setup_a.py` (no GPU or network).
 - The tests need `reportlab` from `requirements-test.txt`; without it 6 PDF tests are skipped.
+- `tests/test_env_imports.py` imports the real embedding stack (llama_index HuggingFace
+  embeddings, sentence_transformers, colpali_engine, FlagEmbedding), each in its own process;
+  packages that are not installed are skipped.
+
+### Environment fixes (`requirements-lock-py311.txt`)
+- `pyarrow==20.0.0` (was 26.0.1): `datasets==2.14.4` uses `pa.PyExtensionType`, removed in Arrow 21.0.0,
+  so any import of sentence_transformers failed.
+- `torch==2.6.0`, `torchvision==0.21.0` (were 2.5.1, 0.20.1; brings `triton==3.2.0` and
+  `nvidia-cusparselt-cu12==0.6.2`): `transformers==4.57.1` refuses `torch.load` on torch < 2.6
+  (CVE-2025-32434), and `BAAI/bge-m3` at `main` has only `pytorch_model.bin`.
+- `export LLAMA_INDEX_CACHE_DIR=/data/llama-index-cache` (in `~/.bashrc` and every run command):
+  llama_index's `HuggingFaceEmbedding` ignores `HF_HOME` and otherwise downloads BGE-M3 to `/tmp/llama_index`.
 
 ## Runs
 
