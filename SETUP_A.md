@@ -83,7 +83,9 @@ for t in $TASKS; do python eval.py --experiment_type text_rag --query_file $t.js
 ```
 
 Output per task: `results_subset/text_rag/Qwen3-VL-8B-Instruct/text_rag_Qwen3-VL-8B-Instruct_<task>.jsonl`
-and `..._eval.json` (Recall@1/5/10 and the other retrieval metrics). Each record also has
+and `..._eval.json` (Recall@1/5/10 and the other retrieval metrics). `<task>` is the query file's
+name, except that `explainable_fact_verification` writes `..._fact_verify.jsonl` and
+`..._fact_verify_eval.json`. Each record also has
 `recall_pages`, `context_chars` and `empty_pages`. Failed questions are kept with
 `status: error`; rerunning the same command retries only the missing ones.
 
