@@ -52,3 +52,12 @@ One line per reported run.
 
 | Date | Commit or tag | Setup | Command | Models | vLLM | Hardware | Notes |
 |---|---|---|---|---|---|---|---|
+| 2026-12-19 | `7e7502c` | A (`text_rag`) | `SETUP_A.md` A5 full loop: `eval.py --experiment_type text_rag`, 5 tasks, `--workers_num 4 --results_root ../results_subset` (vLLM command below) | `Qwen/Qwen3-VL-8B-Instruct` @`0c351dd`; `BAAI/bge-m3` @`5617a9f` (`pytorch_model.bin`) | 0.35.0 | g6e.2xlarge: 1× L40S 46 GB, 8 vCPU, 61 GiB RAM | 540/540, 0 errors, 33m29s. R@10 / Hit@10: FV .406 / .647, NR .424 / .641, TG .547 / .811, CG .534 / .705, KR .341 / .588; all 540 questions .457 / .681. No scoring yet. |
+
+Run of 2026-12-19, details:
+- Answer model (`~/envs/vllm`, with `HF_HOME=/data/hf-cache`):
+  `vllm serve Qwen/Qwen3-VL-8B-Instruct --host 127.0.0.1 --port 8001 --max-model-len 65536 --gpu-memory-utilization 0.8 --served-model-name Qwen/Qwen3-VL-8B-Instruct`
+- Search service (`~/envs/finmrag`): `python search_engine_api.py --embed_model BAAI/bge-m3 --node_dir_prefix bge_ingestion_pdftext --industry AerospaceDefense,Apparel,Automobile,Restaurants,Bank --port 8112 --host 127.0.0.1`
+  (39,638 nodes: 39,652 pages less the 14 without text).
+- `~/envs/finmrag`: `requirements-lock-py311.txt` + `requirements-test.txt`; torch 2.6.0+cu124, transformers 4.57.1.
+- The all-question averages are means over the 540 per-question records; per task they equal the `_eval.json` values.
