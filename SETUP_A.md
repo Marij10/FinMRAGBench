@@ -5,6 +5,15 @@ the page text, with the same task prompts as `vanilla_rag`. Run on the GPU insta
 `FinMRAGAgent/`, in `~/envs/finmrag` unless a step says otherwise. Long steps go in `tmux`,
 with logs in `/data/logs`.
 
+Before any step, and especially inside each `tmux` session, run:
+
+```bash
+export HF_HOME=/data/hf-cache LLAMA_INDEX_CACHE_DIR=/data/llama-index-cache
+```
+
+llama_index's `HuggingFaceEmbedding` (A2, A3) ignores `HF_HOME`; without the second variable it
+downloads BGE-M3 to `/tmp/llama_index` on the root disk.
+
 Prerequisites: `data/FinanceReport -> /data/FinanceReport` holds `pdf/`;
 `data_bench_subset/filings.txt` exists (made by `scripts/make_subset.py --manifest ...`);
 `sudo apt-get install -y poppler-utils` (gives `pdftotext` and `pdfinfo`).

@@ -23,8 +23,8 @@ Defaults are kept: a command written for the upstream code behaves as before.
   (`pdftotext -layout`, one file per page, runs of spaces shrunk to two). Stands in for the
   paper's OCR step, which is not released.
 - `FinMRAGAgent/ingestion.py`: command-line options; without options it runs the original
-  ColQwen2 image ingestion. A page with no text writes an empty `.node` file instead of
-  embedding an empty string (upstream's node loader already drops empty text nodes).
+  ColQwen2 image ingestion. A page with no text writes a `.node` file containing an empty list
+  (`[]`) instead of embedding an empty string (upstream's node loader already drops empty text nodes).
 - `FinMRAGAgent/search_engine_api.py`: `--embed_model`, `--node_dir_prefix` (or `FINMRAG_NODE_DIR`)
   and `--host`. Defaults unchanged (ColQwen2, folder chosen from the model name, 0.0.0.0).
 - `FinMRAGAgent/eval.py`: experiments `text_rag` (BGE-M3 search over page text, top 10 distinct
