@@ -3,7 +3,7 @@
 Upstream code: `sqyangit/FinMRAGBench`, commit `4a474ce`.
 Corpus: `sqyang/FinMRAGBench-Corpus`, revision `8f5c8cf7b972ce271d259e45488a1d208d503cf9`.
 Subset: five industries (AerospaceDefense, Apparel, Automobile, Restaurants, Bank); 540 questions,
-323 filings, 39,649 pages (`data_bench_subset/`).
+323 filings, 39,652 pages (`data_bench_subset/`).
 
 ## Changes to upstream code
 
@@ -32,6 +32,7 @@ Defaults are kept: a command written for the upstream code behaves as before.
   plus one sentence saying the evidence is page text, and the same client as `vanilla_rag`
   (temperature 0, max_tokens 2048). New options `--max_samples` and `--text_dir_prefix`.
 - Tests: `tests/test_subset.py`, `tests/test_setup_a.py` (no GPU or network).
+- The tests need `reportlab` from `requirements-test.txt`; without it 6 PDF tests are skipped.
 
 ## Runs
 

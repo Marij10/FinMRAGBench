@@ -652,5 +652,13 @@
   "questions_total": 887,
   "questions_excluded_spanning_subset_and_other": 0,
   "gold_pages_all": 1357,
-  "gold_pages_outside_subset": 574
+  "gold_pages_outside_subset": 574,
+  "manifest": {
+    "path": "/data/FinanceReport/manifest.jsonl",
+    "sha256": "8a26fcb8cbbd1cceb38b000b27de73c3a9f92ea3b7605a66f1538467be1538ab"
+  },
+  "filings_kept": 323,
+  "filings_total": 723,
+  "pages_kept": 39652,
+  "pages_total": 96549
 }

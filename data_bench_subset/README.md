@@ -14,7 +14,7 @@ AerospaceDefense, Apparel, Automobile, Restaurants and Bank.
 
 A question is kept when all its gold evidence pages come from filings of these
 industries. Items are copied unchanged, with their original ids. The corpus
-subset is 323 of 723 filings and 39,649 of 96,549 pages (from the corpus
+subset is 323 of 723 filings and 39,652 of 96,549 pages (from the corpus
 manifest; `filings.txt` is written when the manifest is passed).
 
 ## Rebuild
@@ -28,7 +28,7 @@ python scripts/make_subset.py --manifest FinMRAGAgent/data/FinanceReport/manifes
 ```
 
 With the manifest, the script also checks that every gold page exists in the
-corpus and prints the filing and page totals (expected: 323 filings, 39,649 pages).
+corpus and prints the filing and page totals (expected: 323 filings, 39,652 pages).
 
 ## Use
 

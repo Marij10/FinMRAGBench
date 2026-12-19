@@ -13,11 +13,11 @@ Prerequisites: `data/FinanceReport -> /data/FinanceReport` holds `pdf/`;
 
 ```bash
 mkdir -p /data/logs
-python scripts/extract_page_text.py --filings ../data_bench_subset/filings.txt --workers 16 \
+python scripts/extract_page_text.py --filings ../data_bench_subset/filings.txt --workers 8 \
   2>&1 | tee /data/logs/a1_extract.log
 ```
 
-Expect `39649 pages in page_text_stats.csv`. The last line also says how many pages have no
+Expect `39652 pages in page_text_stats.csv`. The last line also says how many pages have no
 text layer. Open two or three table pages in `data/FinanceReport/ppocr/` next to their images
 and check that a row's numbers sit on one line.
 
@@ -26,7 +26,7 @@ and check that a row's numbers sit on one line.
 ```bash
 python ingestion.py --input_prefix ppocr --output_prefix bge_ingestion_pdftext \
   --embed_model_name BAAI/bge-m3 2>&1 | tee /data/logs/a2_ingest.log
-ls data/FinanceReport/bge_ingestion_pdftext | wc -l      # expect 39649
+ls data/FinanceReport/bge_ingestion_pdftext | wc -l      # expect 39652
 ```
 
 Resumable: existing `.node` files are skipped.
